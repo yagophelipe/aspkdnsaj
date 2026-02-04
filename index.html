@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FS Brownie & Doces</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <a href="#" class="logo">FS</a>
+        <div class="menu-toggle">☰</div>
+        <nav>
+            <ul>
+                <li><a href="#home">Início</a></li>
+                <li><a href="#cardapio">Cardápio</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>FS Brownie</h1>
+        <p>Doces Tradicionais, Gourmet e Personalizados.</p>
+        <a href="#cardapio" class="btn">Ver Opções</a>
+    </section>
+
+    <section id="cardapio" class="main-section">
+        <h2 class="section-title">Faça seu Pedido</h2>
+        
+        <div class="layout-grid">
+            
+            <div class="menu-column">
+                
+                <div class="menu-category">
+                    <div class="category-header">
+                        <span>DOCES TRADICIONAIS (Cento)</span>
+                        <span>R$ 160,00</span>
+                    </div>
+                    <ul class="item-list">
+                        <li>
+                            <span class="has-tooltip" data-tooltip="Clássico brasileiro feito com chocolate 50% cacau.">• Brigadeiro</span> 
+                            <button class="add-btn" onclick="addToCart('Cento de Brigadeiro', 160)">+</button>
+                        </li>
+                        <li>
+                            <span class="has-tooltip" data-tooltip="Feito com leite Ninho original e textura macia.">• Ninho</span> 
+                            <button class="add-btn" onclick="addToCart('Cento de Ninho', 160)">+</button>
+                        </li>
+                        <li>
+                            <span class="has-tooltip" data-tooltip="O tradicional docinho de coco com cravo.">• Beijinho</span> 
+                            <button class="add-btn" onclick="addToCart('Cento de Beijinho', 160)">+</button>
+                        </li>
+                        <li>
+                            <span class="has-tooltip" data-tooltip="Mistura cremosa de amendoim e doce de leite.">• Paçoca</span> 
+                            <button class="add-btn" onclick="addToCart('Cento de Paçoca', 160)">+</button>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="menu-category">
+                    <div class="category-header">
+                        <span>DOCES GOURMET (Cento)</span>
+                        <span>R$ 170,00</span>
+                    </div>
+                    <ul class="item-list">
+                        <li>
+                            <span class="has-tooltip" data-tooltip="Brigadeiro de Ninho recheado com pura Nutella.">• Ninho c/ Nutella</span> 
+                            <button class="add-btn" onclick="addToCart('Cento Ninho c/ Nutella', 170)">+</button>
+                        </li>
+                        <li>
+                            <span class="has-tooltip" data-tooltip="Crocante por fora, macio por dentro, com avelã.">• Ferreiro Rocher</span> 
+                            <button class="add-btn" onclick="addToCart('Cento Ferreiro Rocher', 170)">+</button>
+                        </li>
+                        <li>
+                            <span class="has-tooltip" data-tooltip="Metade chocolate preto, metade chocolate branco.">• Casadinho</span> 
+                            <button class="add-btn" onclick="addToCart('Cento Casadinho', 170)">+</button>
+                        </li>
+                        <li>
+                            <span class="has-tooltip" data-tooltip="Uva verde sem semente coberta com brigadeiro branco.">• Surpresa de Uva (R$ 180)</span> 
+                            <button class="add-btn" onclick="addToCart('Cento Surpresa de Uva', 180)">+</button>
+                        </li>
+                        <li>
+                            <span class="has-tooltip" data-tooltip="Brigadeiro branco com pedaços de biscoito Oreo.">• Oreo</span> 
+                            <button class="add-btn" onclick="addToCart('Cento Oreo', 170)">+</button>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="menu-category">
+                    <div class="category-header">
+                        <span>BROWNIES</span>
+                    </div>
+                    <ul class="item-list">
+                        <li>
+                            <span class="has-tooltip" data-tooltip="Mini pedaços ideais para festas e eventos.">• Mini Brownie (Cento) - R$ 200</span> 
+                            <button class="add-btn" onclick="addToCart('Cento Mini Brownie', 200)">+</button>
+                        </li>
+                        <li>
+                            <span class="has-tooltip" data-tooltip="Tamanho pequeno, ideal para lembrancinhas.">• Brownie 4x4 - R$ 4,00</span> 
+                            <button class="add-btn" onclick="addToCart('Brownie 4x4', 4)">+</button>
+                        </li>
+                        <li>
+                            <span class="has-tooltip" data-tooltip="Tamanho médio, o mais vendido!">• Brownie 5x5 - R$ 5,00</span> 
+                            <button class="add-btn" onclick="addToCart('Brownie 5x5', 5)">+</button>
+                        </li>
+                        <li>
+                            <span class="has-tooltip" data-tooltip="Tamanho grande, para quem ama muito chocolate.">• Brownie 7x7 - R$ 8,00</span> 
+                            <button class="add-btn" onclick="addToCart('Brownie 7x7', 8)">+</button>
+                        </li>
+                    </ul>
+                </div>
+
+                 <div class="menu-category" id="cestas">
+                    <div class="category-header" style="background-color: #e91e63; color: white;">
+                        <span>CESTA ESPECIAL</span>
+                    </div>
+                    <div style="padding: 10px;">
+                        <h3>Cesta "Encanto"</h3>
+                        <p style="font-size: 0.9rem; color: #555;">Croissant, Pão de Mel, Bolo, Brownie e muito mais.</p>
+                        <br>
+                        <button class="add-btn" style="width: 100%; border-radius: 5px;" onclick="addToCart('Cesta Completa Encanto', 0)">Adicionar Cesta (A combinar)</button>
+                    </div>
+                </div>
+
+            </div>
+
+            <aside class="order-sidebar">
+                <div class="sticky-container">
+                    <h3>Seu Pedido</h3>
+                    
+                    <div id="cart-items-list" class="sidebar-list">
+                        <p class="empty-msg">Adicione itens do cardápio.</p>
+                    </div>
+                    
+                    <div class="sidebar-footer">
+                         <div class="summary-row">
+                            <span>Total Estimado:</span>
+                            <span id="cart-subtotal">R$ 0,00</span>
+                        </div>
+                        
+                        <button class="checkout-btn" onclick="openCheckoutModal()">Fechar Pedido</button>
+                    </div>
+                </div>
+            </aside>
+
+        </div>
+    </section>
+
+    <footer id="contato">
+        <div class="footer-content">
+            <div class="brand">
+                <h2>FS Brownie</h2>
+            </div>
+            <div class="contact-info">
+                <p>📞 (84) 99911-1144</p>
+                <p>📷 @fsbrownie</p>
+            </div>
+        </div>
+        <div class="copy">&copy; 2026 FS Brownie.</div>
+    </footer>
+
+    <section id="checkout-modal" class="intro-overlay" style="display: none;">
+        <div class="intro-card">
+            <div style="text-align: right;">
+                <button onclick="closeCheckoutModal()" style="background:none; border:none; font-size:1.5rem; cursor:pointer;">&times;</button>
+            </div>
+            <div class="logo-large">FS</div>
+            <h2>Finalizar Pedido</h2>
+            <p>Preencha seus dados para enviar o pedido no WhatsApp.</p>
+            
+            <form id="checkout-form" onsubmit="sendToWhatsapp(event)">
+                <div class="form-group">
+                    <label class="form-label">Seu Nome *</label>
+                    <input type="text" id="checkout-name" class="form-input" placeholder="Seu nome completo" required>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">Endereço de Entrega</label>
+                    <textarea id="checkout-address" class="form-input" placeholder="Rua, Número, Bairro..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">Forma de Pagamento</label>
+                    <select id="checkout-payment" class="form-input">
+                        <option value="Pix">Pix</option>
+                        <option value="Dinheiro">Dinheiro</option>
+                        <option value="Cartão">Cartão (Máquina)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">Observações</label>
+                    <textarea id="checkout-obs" class="form-input" placeholder="Ex: Retirar amendoim, entregar após as 14h..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">Possui Cupom?</label>
+                    <div class="discount-box">
+                        <input type="text" id="checkout-coupon" class="form-input" placeholder="Código (Opcional)">
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-enter" style="background-color: #25D366;">Enviar no WhatsApp ➔</button>
+            </form>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
